@@ -1,0 +1,1 @@
+# This extension does not track you in any way. This extension does not send any data out of your computer/browser.

@@ -1,6 +1,7 @@
 # Private Search Engines
 - [DuckDuckGo: https://duckduckgo.com](https://duckduckgo.com)
 - [Startpage: https://startpage.com](https://startpage.com)
+- [searx by bluelock: https://search.bluelock.org](https://search.bluelock.org)
 - [Qwant: https://www.qwant.com](https://www.qwant.com)
 - [Mojeek: https://www.mojeek.com](https://www.mojeek.com)
 - [MetaGer: https://metager.org](https://metager.org)
